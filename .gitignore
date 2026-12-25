@@ -1,16 +1,37 @@
-dataset
-__pycache__
-test/
+# Model weights
 /model_weights.json
 !App/public/model_weights.json
-node_modules
+
+# Python cache
+__pycache__
+
+# Datasets
+dataset
+
+# Build outputs & dependencies
 dist
-.DS_Store
-documentation/
-Future Implementations/
+node_modules
+
+# Tests & reports
 *.test.ts
 *.test.tsx
-test-results/
-playwright-report/
-scratch/
 audit-report/
+playwright-report/
+test/
+test-results/
+
+# Scratch & archived files
+garbage
+scratch/
+
+# Video & media assets
+promo-video
+video
+
+# Documentation & planning
+documentation/
+Future Implementations/
+project_brief.txt
+
+# OS metadata
+.DS_Store

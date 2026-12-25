@@ -1,37 +1,37 @@
 # Logs
-logs
 *.log
+lerna-debug.log*
+logs
 npm-debug.log*
+pnpm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Build outputs & dependencies
 *.local
 *.tsbuildinfo
+dist
+dist-ssr
+node_modules
 
-# Editor directories and files
+# Editor & IDE files
+*.njsproj
+*.ntvs*
+*.sln
+*.suo
+*.sw?
+.DS_Store
+.idea
 .vscode/*
 !.vscode/extensions.json
-.idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
 
-# Testing & E2E
+# Tests & coverage
 *.test.ts
 *.test.tsx
-vitest.config.ts
-test-results/
-playwright-report/
 blob-report/
 coverage/
-scripts/test-*.ts
+playwright-report/
 scratch/
-
+scripts/test-*.ts
+test-results/
+vitest.config.ts
